@@ -1,0 +1,25 @@
+div {
+    float:center;
+}
+.box{
+    width: 500px;
+    height:700px;
+    background-color: rgb(156, 156, 244);
+    text-align: center;
+    font-style:italic;
+    float: center;
+    box-shadow: 5px 5px  lavender;
+
+}
+.box img{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    border:2px solid black;
+    float:center;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
